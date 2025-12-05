@@ -2,6 +2,8 @@
 
 Exports SciCrunch RRID instrument records to TSV, plus a Mix'n'Match-ready TSV.
 
+Catalog: https://mix-n-match.toolforge.org/#/catalog/7511
+
 ## Setup
 - Python 3.10+ and [uv](https://github.com/astral-sh/uv) installed.
 - Install deps from the lockfile: `uv sync`
