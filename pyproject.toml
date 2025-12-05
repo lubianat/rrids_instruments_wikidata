@@ -1,0 +1,11 @@
+[project]
+name = "rrid-instruments-scraper"
+version = "0.1.0"
+description = "Playwright scraper to export RRID instrument resources to TSV."
+requires-python = ">=3.10"
+dependencies = [
+    "playwright>=1.40.0,<1.50.0",
+]
+
+[tool.uv]
+cache-dir = ".uv_cache"
